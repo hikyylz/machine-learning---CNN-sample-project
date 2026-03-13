@@ -1,0 +1,34 @@
+# macOS
+.DS_Store
+
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Jupyter (if any)
+.ipynb_checkpoints/
+
+# Dataset / large files (do not push)
+cityscapesExtracted.zip
+cityscapesExtractedResized/
+cityscapesExtractedValResized/
+cityscapesExtractedTestResized/
+
+# TensorBoard / experiment logs
+runs/
+events.out.tfevents.*
+
+# Model checkpoints (optional to publish)
+*.pth
+
+# Generated outputs
+confusion_matrix.png
+
+# School doc / process notes (do not publish)
+proje_yapim_sureci.txt
+calistirma_sonuclari.txt
